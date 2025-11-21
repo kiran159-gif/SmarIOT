@@ -1,0 +1,11 @@
+{
+  "irrigation_system": {
+    "moisture": 580,
+    "temperature": 27.5,
+    "humidity": 60.2,
+    "pump_state": false,
+    "auto_mode": true,
+    "moisture_threshold": 520,
+    "timestamp": 1730885400
+  }
+}

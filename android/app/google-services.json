@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496834421411",
+    "project_id": "smart-irrigation-kiran",
+    "storage_bucket": "smart-irrigation-kiran.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496834421411:android:35dac540e897bd5f11d516",
+        "android_client_info": {
+          "package_name": "com.example.smart_irrigation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRQff8TdIvAwx-YKTON-aP4lIY3zaZnzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
